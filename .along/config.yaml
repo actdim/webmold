@@ -1,0 +1,11 @@
+# .along/config.yaml - tracked repository settings for Along.
+# Host-only security keys (operators, bot_token, cookie_secret, allowed_chats, write_roots, host, port)
+# are forbidden here and belong in ~/.along/config.yaml. A secret-looking key may only hold a
+# "${VAR}" reference; its value lives in .along/.env (git-ignored) or in ~/.along/.env.
+version: 1
+verify:
+  tests: none
+  reason: no test suite yet
+  tracked_by: debt--add-tests
+  checks:
+  - lint
