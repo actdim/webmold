@@ -5,7 +5,7 @@
     "type": "module",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
-    "packageManager": "pnpm@10.21.0",
+    "packageManager": "pnpm@12.23.0",
     "scripts": {
         "run": "ts-node src/main.ts",
         "dev": "tsx watch src/main.ts",
